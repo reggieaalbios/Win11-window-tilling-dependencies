@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "assetVersion": "yasb-2.0.6-wwt.1",
+  "upstream": {
+    "repository": "amnweb/yasb", "revision": "v2.0.6",
+    "url": "https://github.com/amnweb/yasb/archive/refs/tags/v2.0.6.zip",
+    "sha256": "B8E89612080677D36D5649333745C3A95B3562F162D7F63E9A84EEC9CEAE4101"
+  },
+  "dependencies": {
+    "pyvda": "8ce2209abce93765d7e32dd6e3b54758de130e4d",
+    "qtCssEngine": "2a178cf7c994c63cab46224554bedf21e9639541"
+  },
+  "overlays": [
+    { "file": "overlays/shortcut_guide.py", "sha256": "495C30071B278D416A68CE430046C2C71450669D5075EA2881FA5F795E0DD47E" },
+    { "file": "overlays/shortcut_guide_validation.py", "sha256": "96999FB2DB70D9CD3AC136ED86E04E99E90AEDC92F9ECF78767C8F899412CE2A" }
+  ],
+  "build": { "platform": "windows-x64", "python": "3.14", "format": "msi" },
+  "asset": {
+    "file": "yasb-2.0.6-wwt-x64.msi", "size": 35344384,
+    "sha256": "6EB70C36B2E3A185449FCADC58E7138EF9D74869EC6219DE55457FB1F8D3DFD6"
+  }
+}
+
